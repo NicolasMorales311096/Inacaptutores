@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Quiz Tutor INACAPTUTOR</h2>
+<p>Responde las siguientes preguntas. Necesitas 7 correctas para aprobar.</p>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <p><strong>1) ¿Qué significa POO?</strong></p>
+    <input type="radio" name="p1" value="a"> Programación Obligatoria de Objetos<br>
+    <input type="radio" name="p1" value="b"> Programación Orientada a Objetos<br>
+    <input type="radio" name="p1" value="c"> Proceso Oficial Operativo<br>
+    <input type="radio" name="p1" value="d"> Programa Obligatorio Online<br>
+
+    <p><strong>2) ¿Qué estructura permite repetir instrucciones?</strong></p>
+    <input type="radio" name="p2" value="a"> Bucles (for, while)<br>
+    <input type="radio" name="p2" value="b"> Condicionales<br>
+    <input type="radio" name="p2" value="c"> Funciones<br>
+    <input type="radio" name="p2" value="d"> Comentarios<br>
+
+    <p><strong>3) Comando SQL para leer datos:</strong></p>
+    <input type="radio" name="p3" value="a"> INSERT<br>
+    <input type="radio" name="p3" value="b"> UPDATE<br>
+    <input type="radio" name="p3" value="c"> SELECT<br>
+    <input type="radio" name="p3" value="d"> DELETE<br>
+
+    <p><strong>4) ¿Qué es una clave primaria?</strong></p>
+    <input type="radio" name="p4" value="a"> Identificador único<br>
+    <input type="radio" name="p4" value="b"> Información repetible<br>
+    <input type="radio" name="p4" value="c"> Un tipo SQL<br>
+    <input type="radio" name="p4" value="d"> Un dato opcional<br>
+
+    <p><strong>5) Comando "Resolver" en GeoGebra:</strong></p>
+    <input type="radio" name="p5" value="a"> Dibujar<br>
+    <input type="radio" name="p5" value="b"> Resolver ecuaciones<br>
+    <input type="radio" name="p5" value="c"> Crear puntos aleatorios<br>
+    <input type="radio" name="p5" value="d"> Calcular área<br>
+
+    <p><strong>6) Comando AjustePolinomico:</strong></p>
+    <input type="radio" name="p6" value="a"> Crear polígonos<br>
+    <input type="radio" name="p6" value="b"> Medir ángulos<br>
+    <input type="radio" name="p6" value="c"> Regresión lineal<br>
+    <input type="radio" name="p6" value="d"> Ajustar polinomio a datos<br>
+
+    <p><strong>7) Buena práctica de seguridad:</strong></p>
+    <input type="radio" name="p7" value="a"> Usar la misma contraseña<br>
+    <input type="radio" name="p7" value="b"> No bloquear dispositivos<br>
+    <input type="radio" name="p7" value="c"> Actualizar contraseñas<br>
+    <input type="radio" name="p7" value="d"> Conectarte a Wifi públicas<br>
+
+    <p><strong>8) ¿Qué es un firewall?</strong></p>
+    <input type="radio" name="p8" value="a"> Filtrado de red<br>
+    <input type="radio" name="p8" value="b"> Virus<br>
+    <input type="radio" name="p8" value="c"> Software de edición<br>
+    <input type="radio" name="p8" value="d"> Almacenamiento<br>
+
+    <p><strong>9) ¿Qué es hardware?</strong></p>
+    <input type="radio" name="p9" value="a"> Chrome<br>
+    <input type="radio" name="p9" value="b"> RAM<br>
+    <input type="radio" name="p9" value="c"> Photoshop<br>
+    <input type="radio" name="p9" value="d"> Windows<br>
+
+    <p><strong>10) ¿Función del disipador?</strong></p>
+    <input type="radio" name="p10" value="a"> Guardar datos<br>
+    <input type="radio" name="p10" value="b"> Mostrar gráficos<br>
+    <input type="radio" name="p10" value="c"> Subir voltaje<br>
+    <input type="radio" name="p10" value="d"> Enfriar CPU<br><br>
+
+    <button type="submit">Enviar Quiz</button>
+</form>
+{% endblock %}

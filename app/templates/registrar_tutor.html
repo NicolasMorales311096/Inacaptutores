@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Registro Tutor - INACAPTUTOR</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <label>Nombre:</label><br>
+    <input type="text" name="nombre" required><br><br>
+
+    <label>Apellido:</label><br>
+    <input type="text" name="apellido" required><br><br>
+
+    <label>Semestre en curso:</label><br>
+    <select name="semestre" required>
+        <option value="1">1° Semestre</option>
+        <option value="2">2° Semestre</option>
+        <option value="3">3° Semestre</option>
+        <option value="4">4° Semestre</option>
+    </select><br><br>
+
+    <label>Ramo que quieres tutorizar:</label><br>
+    <select name="ramo" required>
+        <option>Formación Ciudadana</option>
+        <option>Resolución de Problemas en Álgebra</option>
+        <option>Introducción a la Programación Segura</option>
+        <option>Fundamentos de Base de Datos</option>
+        <option>Fundamentos de Hardware y Software</option>
+        <option>Administración</option>
+        <option>Funciones y Matrices</option>
+        <option>Programación Orientada a Objeto Seguro</option>
+        <option>Bases de Datos Estructuradas</option>
+        <option>Metodología de Desarrollo Ágil</option>
+        <option>Modelamiento de Soluciones Informáticas</option>
+        <option>Innovación y Emprendimiento I</option>
+        <option>Programación Front End</option>
+        <option>Bases de Datos No Estructuradas</option>
+        <option>Fundamentos de Seguridad de la Información</option>
+        <option>Sistemas Operativos</option>
+        <option>Electivo de Tendencias I</option>
+        <option>Inglés Inicial</option>
+        <option>Programación Back End</option>
+        <option>Aplicaciones Móviles para IoT</option>
+        <option>Ingeniería de Software</option>
+        <option>Proyecto Integrado</option>
+        <option>Electivo de Tendencias II</option>
+    </select><br><br>
+
+    <button type="submit">Ir al Quiz</button>
+</form>
+{% endblock %}

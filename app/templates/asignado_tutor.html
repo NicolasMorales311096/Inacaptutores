@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>¡Has sido asignado como tutor! 🎉</h2>
+<p>Tienes <strong>{{ puntaje }}</strong> respuestas correctas.</p>
+<p>Ayudarás al pupilo <strong>{{ pupilo.nombre }} {{ pupilo.apellido }}</strong> en <strong>{{ ramo }}</strong>.</p>
+<br>
+<a href="/tutor/">Registrar otro tutor</a>
+{% endblock %}

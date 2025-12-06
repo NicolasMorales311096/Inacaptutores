@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+{% if tutor_apto %}
+    <h2>¡Felicidades {{ nombre }}!</h2>
+    <p>Has obtenido <strong>{{ puntaje }}</strong> respuestas correctas.</p>
+    <p><strong>¡Eres apto para ser tutor!</strong></p>
+{% else %}
+    <h2>{{ nombre }}, lo sentimos</h2>
+    <p>Obtuviste <strong>{{ puntaje }}</strong> respuestas correctas.</p>
+    <p>No eres apto para ser tutor por ahora.</p>
+{% endif %}
+<br>
+<a href="/tutor/">Registrar otro tutor</a>
+{% endblock %}
